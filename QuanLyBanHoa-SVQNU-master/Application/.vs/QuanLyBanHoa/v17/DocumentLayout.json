@@ -1,0 +1,565 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5DFBBBFE-E5D4-4EDC-92EA-C6CC0C826EEB}|QuanLyBanHoa\\Application.csproj|d:\\phan_mem_quan_ly_ban_hoa\\do-an-quan-ly-ban-hoa-main\\quanlycuahangbanhoa\\application\\quanlybanhoa\\forms\\sellproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5DFBBBFE-E5D4-4EDC-92EA-C6CC0C826EEB}|QuanLyBanHoa\\Application.csproj|solutionrelative:quanlybanhoa\\forms\\sellproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5DFBBBFE-E5D4-4EDC-92EA-C6CC0C826EEB}|QuanLyBanHoa\\Application.csproj|D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\quanlybanhoa\\forms\\importgoods.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5DFBBBFE-E5D4-4EDC-92EA-C6CC0C826EEB}|QuanLyBanHoa\\Application.csproj|solutionrelative:quanlybanhoa\\forms\\importgoods.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5DFBBBFE-E5D4-4EDC-92EA-C6CC0C826EEB}|QuanLyBanHoa\\Application.csproj|D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\quanlybanhoa\\forms\\customers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5DFBBBFE-E5D4-4EDC-92EA-C6CC0C826EEB}|QuanLyBanHoa\\Application.csproj|solutionrelative:quanlybanhoa\\forms\\customers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5DFBBBFE-E5D4-4EDC-92EA-C6CC0C826EEB}|QuanLyBanHoa\\Application.csproj|D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\quanlybanhoa\\forms\\createaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5DFBBBFE-E5D4-4EDC-92EA-C6CC0C826EEB}|QuanLyBanHoa\\Application.csproj|solutionrelative:quanlybanhoa\\forms\\createaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5DFBBBFE-E5D4-4EDC-92EA-C6CC0C826EEB}|QuanLyBanHoa\\Application.csproj|D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\quanlybanhoa\\forms\\changepassword.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5DFBBBFE-E5D4-4EDC-92EA-C6CC0C826EEB}|QuanLyBanHoa\\Application.csproj|solutionrelative:quanlybanhoa\\forms\\changepassword.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5DFBBBFE-E5D4-4EDC-92EA-C6CC0C826EEB}|QuanLyBanHoa\\Application.csproj|D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\quanlybanhoa\\forms\\addproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5DFBBBFE-E5D4-4EDC-92EA-C6CC0C826EEB}|QuanLyBanHoa\\Application.csproj|solutionrelative:quanlybanhoa\\forms\\addproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5DFBBBFE-E5D4-4EDC-92EA-C6CC0C826EEB}|QuanLyBanHoa\\Application.csproj|D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\quanlybanhoa\\mainscreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5DFBBBFE-E5D4-4EDC-92EA-C6CC0C826EEB}|QuanLyBanHoa\\Application.csproj|solutionrelative:quanlybanhoa\\mainscreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5DFBBBFE-E5D4-4EDC-92EA-C6CC0C826EEB}|QuanLyBanHoa\\Application.csproj|D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\quanlybanhoa\\chatform .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5DFBBBFE-E5D4-4EDC-92EA-C6CC0C826EEB}|QuanLyBanHoa\\Application.csproj|solutionrelative:quanlybanhoa\\chatform .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5DFBBBFE-E5D4-4EDC-92EA-C6CC0C826EEB}|QuanLyBanHoa\\Application.csproj|D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\quanlybanhoa\\chatform .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5DFBBBFE-E5D4-4EDC-92EA-C6CC0C826EEB}|QuanLyBanHoa\\Application.csproj|solutionrelative:quanlybanhoa\\chatform .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5DFBBBFE-E5D4-4EDC-92EA-C6CC0C826EEB}|QuanLyBanHoa\\Application.csproj|D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\quanlybanhoa\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5DFBBBFE-E5D4-4EDC-92EA-C6CC0C826EEB}|QuanLyBanHoa\\Application.csproj|solutionrelative:quanlybanhoa\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5DFBBBFE-E5D4-4EDC-92EA-C6CC0C826EEB}|QuanLyBanHoa\\Application.csproj|D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\quanlybanhoa\\mainscreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5DFBBBFE-E5D4-4EDC-92EA-C6CC0C826EEB}|QuanLyBanHoa\\Application.csproj|solutionrelative:quanlybanhoa\\mainscreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5DFBBBFE-E5D4-4EDC-92EA-C6CC0C826EEB}|QuanLyBanHoa\\Application.csproj|D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\quanlybanhoa\\forms\\importgoods.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5DFBBBFE-E5D4-4EDC-92EA-C6CC0C826EEB}|QuanLyBanHoa\\Application.csproj|solutionrelative:quanlybanhoa\\forms\\importgoods.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5DFBBBFE-E5D4-4EDC-92EA-C6CC0C826EEB}|QuanLyBanHoa\\Application.csproj|D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\quanlybanhoa\\forms\\usermanagement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5DFBBBFE-E5D4-4EDC-92EA-C6CC0C826EEB}|QuanLyBanHoa\\Application.csproj|solutionrelative:quanlybanhoa\\forms\\usermanagement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5DFBBBFE-E5D4-4EDC-92EA-C6CC0C826EEB}|QuanLyBanHoa\\Application.csproj|D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\quanlybanhoa\\forms\\userinformation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5DFBBBFE-E5D4-4EDC-92EA-C6CC0C826EEB}|QuanLyBanHoa\\Application.csproj|solutionrelative:quanlybanhoa\\forms\\userinformation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5DFBBBFE-E5D4-4EDC-92EA-C6CC0C826EEB}|QuanLyBanHoa\\Application.csproj|D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\quanlybanhoa\\forms\\setting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5DFBBBFE-E5D4-4EDC-92EA-C6CC0C826EEB}|QuanLyBanHoa\\Application.csproj|solutionrelative:quanlybanhoa\\forms\\setting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5DFBBBFE-E5D4-4EDC-92EA-C6CC0C826EEB}|QuanLyBanHoa\\Application.csproj|D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\quanlybanhoa\\supportform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5DFBBBFE-E5D4-4EDC-92EA-C6CC0C826EEB}|QuanLyBanHoa\\Application.csproj|solutionrelative:quanlybanhoa\\supportform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5DFBBBFE-E5D4-4EDC-92EA-C6CC0C826EEB}|QuanLyBanHoa\\Application.csproj|D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\quanlybanhoa\\products.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5DFBBBFE-E5D4-4EDC-92EA-C6CC0C826EEB}|QuanLyBanHoa\\Application.csproj|solutionrelative:quanlybanhoa\\products.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5DFBBBFE-E5D4-4EDC-92EA-C6CC0C826EEB}|QuanLyBanHoa\\Application.csproj|D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\quanlybanhoa\\forms\\importgoods.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5DFBBBFE-E5D4-4EDC-92EA-C6CC0C826EEB}|QuanLyBanHoa\\Application.csproj|solutionrelative:quanlybanhoa\\forms\\importgoods.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5DFBBBFE-E5D4-4EDC-92EA-C6CC0C826EEB}|QuanLyBanHoa\\Application.csproj|D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\quanlybanhoa\\forms\\importgoods.resx||{FF4D6ACA-9352-4A5F-821E-F4D6EBDCAB11}",
+      "RelativeMoniker": "D:0:0:{5DFBBBFE-E5D4-4EDC-92EA-C6CC0C826EEB}|QuanLyBanHoa\\Application.csproj|solutionrelative:quanlybanhoa\\forms\\importgoods.resx||{FF4D6ACA-9352-4A5F-821E-F4D6EBDCAB11}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5DFBBBFE-E5D4-4EDC-92EA-C6CC0C826EEB}|QuanLyBanHoa\\Application.csproj|D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\quanlybanhoa\\forms\\sellproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5DFBBBFE-E5D4-4EDC-92EA-C6CC0C826EEB}|QuanLyBanHoa\\Application.csproj|solutionrelative:quanlybanhoa\\forms\\sellproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5DFBBBFE-E5D4-4EDC-92EA-C6CC0C826EEB}|QuanLyBanHoa\\Application.csproj|D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\quanlybanhoa\\mainscreen.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5DFBBBFE-E5D4-4EDC-92EA-C6CC0C826EEB}|QuanLyBanHoa\\Application.csproj|solutionrelative:quanlybanhoa\\mainscreen.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5DFBBBFE-E5D4-4EDC-92EA-C6CC0C826EEB}|QuanLyBanHoa\\Application.csproj|D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\quanlybanhoa\\supportform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5DFBBBFE-E5D4-4EDC-92EA-C6CC0C826EEB}|QuanLyBanHoa\\Application.csproj|solutionrelative:quanlybanhoa\\supportform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5DFBBBFE-E5D4-4EDC-92EA-C6CC0C826EEB}|QuanLyBanHoa\\Application.csproj|D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\quanlybanhoa\\supportform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5DFBBBFE-E5D4-4EDC-92EA-C6CC0C826EEB}|QuanLyBanHoa\\Application.csproj|solutionrelative:quanlybanhoa\\supportform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5DFBBBFE-E5D4-4EDC-92EA-C6CC0C826EEB}|QuanLyBanHoa\\Application.csproj|D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\quanlybanhoa\\chatform .designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5DFBBBFE-E5D4-4EDC-92EA-C6CC0C826EEB}|QuanLyBanHoa\\Application.csproj|solutionrelative:quanlybanhoa\\chatform .designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5DFBBBFE-E5D4-4EDC-92EA-C6CC0C826EEB}|QuanLyBanHoa\\Application.csproj|D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\quanlybanhoa\\supportform.resx||{FF4D6ACA-9352-4A5F-821E-F4D6EBDCAB11}",
+      "RelativeMoniker": "D:0:0:{5DFBBBFE-E5D4-4EDC-92EA-C6CC0C826EEB}|QuanLyBanHoa\\Application.csproj|solutionrelative:quanlybanhoa\\supportform.resx||{FF4D6ACA-9352-4A5F-821E-F4D6EBDCAB11}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5DFBBBFE-E5D4-4EDC-92EA-C6CC0C826EEB}|QuanLyBanHoa\\Application.csproj|D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\quanlybanhoa\\forms\\customers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5DFBBBFE-E5D4-4EDC-92EA-C6CC0C826EEB}|QuanLyBanHoa\\Application.csproj|solutionrelative:quanlybanhoa\\forms\\customers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5DFBBBFE-E5D4-4EDC-92EA-C6CC0C826EEB}|QuanLyBanHoa\\Application.csproj|D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\quanlybanhoa\\dao\\dataprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5DFBBBFE-E5D4-4EDC-92EA-C6CC0C826EEB}|QuanLyBanHoa\\Application.csproj|solutionrelative:quanlybanhoa\\dao\\dataprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5DFBBBFE-E5D4-4EDC-92EA-C6CC0C826EEB}|QuanLyBanHoa\\Application.csproj|D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\quanlybanhoa\\dao\\customerdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5DFBBBFE-E5D4-4EDC-92EA-C6CC0C826EEB}|QuanLyBanHoa\\Application.csproj|solutionrelative:quanlybanhoa\\dao\\customerdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5DFBBBFE-E5D4-4EDC-92EA-C6CC0C826EEB}|QuanLyBanHoa\\Application.csproj|D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\quanlybanhoa\\dao\\accountdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5DFBBBFE-E5D4-4EDC-92EA-C6CC0C826EEB}|QuanLyBanHoa\\Application.csproj|solutionrelative:quanlybanhoa\\dao\\accountdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5DFBBBFE-E5D4-4EDC-92EA-C6CC0C826EEB}|QuanLyBanHoa\\Application.csproj|D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\quanlybanhoa\\forms\\usermanagement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5DFBBBFE-E5D4-4EDC-92EA-C6CC0C826EEB}|QuanLyBanHoa\\Application.csproj|solutionrelative:quanlybanhoa\\forms\\usermanagement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5DFBBBFE-E5D4-4EDC-92EA-C6CC0C826EEB}|QuanLyBanHoa\\Application.csproj|D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\quanlybanhoa\\forms\\createaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5DFBBBFE-E5D4-4EDC-92EA-C6CC0C826EEB}|QuanLyBanHoa\\Application.csproj|solutionrelative:quanlybanhoa\\forms\\createaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5DFBBBFE-E5D4-4EDC-92EA-C6CC0C826EEB}|QuanLyBanHoa\\Application.csproj|D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\quanlybanhoa\\dao\\importgooddao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5DFBBBFE-E5D4-4EDC-92EA-C6CC0C826EEB}|QuanLyBanHoa\\Application.csproj|solutionrelative:quanlybanhoa\\dao\\importgooddao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5DFBBBFE-E5D4-4EDC-92EA-C6CC0C826EEB}|QuanLyBanHoa\\Application.csproj|D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\quanlybanhoa\\dao\\billdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5DFBBBFE-E5D4-4EDC-92EA-C6CC0C826EEB}|QuanLyBanHoa\\Application.csproj|solutionrelative:quanlybanhoa\\dao\\billdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5DFBBBFE-E5D4-4EDC-92EA-C6CC0C826EEB}|QuanLyBanHoa\\Application.csproj|D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\quanlybanhoa\\forms\\changepassword.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5DFBBBFE-E5D4-4EDC-92EA-C6CC0C826EEB}|QuanLyBanHoa\\Application.csproj|solutionrelative:quanlybanhoa\\forms\\changepassword.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5DFBBBFE-E5D4-4EDC-92EA-C6CC0C826EEB}|QuanLyBanHoa\\Application.csproj|D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\quanlybanhoa\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5DFBBBFE-E5D4-4EDC-92EA-C6CC0C826EEB}|QuanLyBanHoa\\Application.csproj|solutionrelative:quanlybanhoa\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AddProduct.cs [Design]",
+              "DocumentMoniker": "D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\QuanLyBanHoa\\Forms\\AddProduct.cs",
+              "RelativeDocumentMoniker": "QuanLyBanHoa\\Forms\\AddProduct.cs",
+              "ToolTip": "D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\QuanLyBanHoa\\Forms\\AddProduct.cs [Design]",
+              "RelativeToolTip": "QuanLyBanHoa\\Forms\\AddProduct.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-29T03:22:30.797Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ChangePassword.cs [Design]",
+              "DocumentMoniker": "D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\QuanLyBanHoa\\Forms\\ChangePassword.cs",
+              "RelativeDocumentMoniker": "QuanLyBanHoa\\Forms\\ChangePassword.cs",
+              "ToolTip": "D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\QuanLyBanHoa\\Forms\\ChangePassword.cs [Design]",
+              "RelativeToolTip": "QuanLyBanHoa\\Forms\\ChangePassword.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-29T03:22:36.067Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CreateAccount.cs [Design]",
+              "DocumentMoniker": "D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\QuanLyBanHoa\\Forms\\CreateAccount.cs",
+              "RelativeDocumentMoniker": "QuanLyBanHoa\\Forms\\CreateAccount.cs",
+              "ToolTip": "D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\QuanLyBanHoa\\Forms\\CreateAccount.cs [Design]",
+              "RelativeToolTip": "QuanLyBanHoa\\Forms\\CreateAccount.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-29T03:22:38.12Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Customers.cs [Design]",
+              "DocumentMoniker": "D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\QuanLyBanHoa\\Forms\\Customers.cs",
+              "RelativeDocumentMoniker": "QuanLyBanHoa\\Forms\\Customers.cs",
+              "ToolTip": "D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\QuanLyBanHoa\\Forms\\Customers.cs [Design]",
+              "RelativeToolTip": "QuanLyBanHoa\\Forms\\Customers.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-29T03:22:41.312Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ImportGoods.cs [Design]",
+              "DocumentMoniker": "D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\QuanLyBanHoa\\Forms\\ImportGoods.cs",
+              "RelativeDocumentMoniker": "QuanLyBanHoa\\Forms\\ImportGoods.cs",
+              "ToolTip": "D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\QuanLyBanHoa\\Forms\\ImportGoods.cs [Design]",
+              "RelativeToolTip": "QuanLyBanHoa\\Forms\\ImportGoods.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-29T03:29:23.099Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SellProduct.cs [Design]",
+              "DocumentMoniker": "D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\QuanLyBanHoa\\Forms\\SellProduct.cs",
+              "RelativeDocumentMoniker": "QuanLyBanHoa\\Forms\\SellProduct.cs",
+              "ToolTip": "D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\QuanLyBanHoa\\Forms\\SellProduct.cs [Design]",
+              "RelativeToolTip": "QuanLyBanHoa\\Forms\\SellProduct.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-29T03:29:24.101Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MainScreen.cs [Design]",
+              "DocumentMoniker": "D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\QuanLyBanHoa\\MainScreen.cs",
+              "RelativeDocumentMoniker": "QuanLyBanHoa\\MainScreen.cs",
+              "ToolTip": "D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\QuanLyBanHoa\\MainScreen.cs [Design]",
+              "RelativeToolTip": "QuanLyBanHoa\\MainScreen.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-29T03:29:32.051Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ChatForm .cs",
+              "DocumentMoniker": "D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\QuanLyBanHoa\\ChatForm .cs",
+              "RelativeDocumentMoniker": "QuanLyBanHoa\\ChatForm .cs",
+              "ToolTip": "D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\QuanLyBanHoa\\ChatForm .cs",
+              "RelativeToolTip": "QuanLyBanHoa\\ChatForm .cs",
+              "ViewState": "AQIAABMAAAAAAAAAAAAQwBQAAABBAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-08T08:21:16.538Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ChatForm .cs [Design]",
+              "DocumentMoniker": "D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\QuanLyBanHoa\\ChatForm .cs",
+              "RelativeDocumentMoniker": "QuanLyBanHoa\\ChatForm .cs",
+              "ToolTip": "D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\QuanLyBanHoa\\ChatForm .cs [Design]",
+              "RelativeToolTip": "QuanLyBanHoa\\ChatForm .cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-08T08:17:16.337Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "login.cs [Design]",
+              "DocumentMoniker": "D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\QuanLyBanHoa\\login.cs",
+              "RelativeDocumentMoniker": "QuanLyBanHoa\\login.cs",
+              "ToolTip": "D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\QuanLyBanHoa\\login.cs [Design]",
+              "RelativeToolTip": "QuanLyBanHoa\\login.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-29T02:37:29.172Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MainScreen.cs",
+              "DocumentMoniker": "D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\QuanLyBanHoa\\MainScreen.cs",
+              "RelativeDocumentMoniker": "QuanLyBanHoa\\MainScreen.cs",
+              "ToolTip": "D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\QuanLyBanHoa\\MainScreen.cs",
+              "RelativeToolTip": "QuanLyBanHoa\\MainScreen.cs",
+              "ViewState": "AQIAAGsBAAAAAAAAAAAiwAkBAAA/AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-29T13:01:16.048Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ImportGoods.cs",
+              "DocumentMoniker": "D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\QuanLyBanHoa\\Forms\\ImportGoods.cs",
+              "RelativeDocumentMoniker": "QuanLyBanHoa\\Forms\\ImportGoods.cs",
+              "ToolTip": "D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\QuanLyBanHoa\\Forms\\ImportGoods.cs",
+              "RelativeToolTip": "QuanLyBanHoa\\Forms\\ImportGoods.cs",
+              "ViewState": "AQIAAGMAAAAAAAAAAAAowGYBAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-29T13:08:56.809Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "UserManagement.cs [Design]",
+              "DocumentMoniker": "D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\QuanLyBanHoa\\Forms\\UserManagement.cs",
+              "RelativeDocumentMoniker": "QuanLyBanHoa\\Forms\\UserManagement.cs",
+              "ToolTip": "D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\QuanLyBanHoa\\Forms\\UserManagement.cs [Design]",
+              "RelativeToolTip": "QuanLyBanHoa\\Forms\\UserManagement.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-29T03:29:28.181Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "UserInformation.cs [Design]",
+              "DocumentMoniker": "D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\QuanLyBanHoa\\Forms\\UserInformation.cs",
+              "RelativeDocumentMoniker": "QuanLyBanHoa\\Forms\\UserInformation.cs",
+              "ToolTip": "D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\QuanLyBanHoa\\Forms\\UserInformation.cs [Design]",
+              "RelativeToolTip": "QuanLyBanHoa\\Forms\\UserInformation.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-29T03:29:26.401Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Setting.cs [Design]",
+              "DocumentMoniker": "D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\QuanLyBanHoa\\Forms\\Setting.cs",
+              "RelativeDocumentMoniker": "QuanLyBanHoa\\Forms\\Setting.cs",
+              "ToolTip": "D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\QuanLyBanHoa\\Forms\\Setting.cs [Design]",
+              "RelativeToolTip": "QuanLyBanHoa\\Forms\\Setting.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-29T03:29:25.234Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "SupportForm.cs [Design]",
+              "DocumentMoniker": "D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\QuanLyBanHoa\\SupportForm.cs",
+              "RelativeDocumentMoniker": "QuanLyBanHoa\\SupportForm.cs",
+              "ToolTip": "D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\QuanLyBanHoa\\SupportForm.cs [Design]",
+              "RelativeToolTip": "QuanLyBanHoa\\SupportForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-07T16:35:23.221Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Products.cs [Design]",
+              "DocumentMoniker": "D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\QuanLyBanHoa\\Products.cs",
+              "RelativeDocumentMoniker": "QuanLyBanHoa\\Products.cs",
+              "ToolTip": "D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\QuanLyBanHoa\\Products.cs [Design]",
+              "RelativeToolTip": "QuanLyBanHoa\\Products.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-29T13:03:19.403Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ImportGoods.Designer.cs",
+              "DocumentMoniker": "D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\QuanLyBanHoa\\Forms\\ImportGoods.Designer.cs",
+              "RelativeDocumentMoniker": "QuanLyBanHoa\\Forms\\ImportGoods.Designer.cs",
+              "ToolTip": "D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\QuanLyBanHoa\\Forms\\ImportGoods.Designer.cs",
+              "RelativeToolTip": "QuanLyBanHoa\\Forms\\ImportGoods.Designer.cs",
+              "ViewState": "AQIAANQDAAAAAAAAAAAAANQDAAAGAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-29T13:22:29.09Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ImportGoods.resx",
+              "DocumentMoniker": "D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\QuanLyBanHoa\\Forms\\ImportGoods.resx",
+              "RelativeDocumentMoniker": "QuanLyBanHoa\\Forms\\ImportGoods.resx",
+              "ToolTip": "D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\QuanLyBanHoa\\Forms\\ImportGoods.resx",
+              "RelativeToolTip": "QuanLyBanHoa\\Forms\\ImportGoods.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2024-10-29T13:23:55.369Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "SellProduct.cs",
+              "DocumentMoniker": "D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\QuanLyBanHoa\\Forms\\SellProduct.cs",
+              "RelativeDocumentMoniker": "QuanLyBanHoa\\Forms\\SellProduct.cs",
+              "ToolTip": "D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\QuanLyBanHoa\\Forms\\SellProduct.cs",
+              "RelativeToolTip": "QuanLyBanHoa\\Forms\\SellProduct.cs",
+              "ViewState": "AQIAAE0AAAAAAAAAAAAIwGQAAAAoAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-07T16:23:30.788Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "MainScreen.Designer.cs",
+              "DocumentMoniker": "D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\QuanLyBanHoa\\MainScreen.Designer.cs",
+              "RelativeDocumentMoniker": "QuanLyBanHoa\\MainScreen.Designer.cs",
+              "ToolTip": "D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\QuanLyBanHoa\\MainScreen.Designer.cs",
+              "RelativeToolTip": "QuanLyBanHoa\\MainScreen.Designer.cs",
+              "ViewState": "AQIAAO4BAAAAAAAAAAAswPYBAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-06T16:26:55.669Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "SupportForm.cs",
+              "DocumentMoniker": "D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\QuanLyBanHoa\\SupportForm.cs",
+              "RelativeDocumentMoniker": "QuanLyBanHoa\\SupportForm.cs",
+              "ToolTip": "D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\QuanLyBanHoa\\SupportForm.cs",
+              "RelativeToolTip": "QuanLyBanHoa\\SupportForm.cs",
+              "ViewState": "AQIAABgAAAAAAAAAAAAkwDEAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-06T16:35:00.18Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "SupportForm.Designer.cs",
+              "DocumentMoniker": "D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\QuanLyBanHoa\\SupportForm.Designer.cs",
+              "RelativeDocumentMoniker": "QuanLyBanHoa\\SupportForm.Designer.cs",
+              "ToolTip": "D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\QuanLyBanHoa\\SupportForm.Designer.cs",
+              "RelativeToolTip": "QuanLyBanHoa\\SupportForm.Designer.cs",
+              "ViewState": "AQIAAAgAAAAAAAAAAAAkwKUAAAAwAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-07T15:48:18.498Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ChatForm .Designer.cs",
+              "DocumentMoniker": "D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\QuanLyBanHoa\\ChatForm .Designer.cs",
+              "RelativeDocumentMoniker": "QuanLyBanHoa\\ChatForm .Designer.cs",
+              "ToolTip": "D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\QuanLyBanHoa\\ChatForm .Designer.cs",
+              "RelativeToolTip": "QuanLyBanHoa\\ChatForm .Designer.cs",
+              "ViewState": "AQIAAFcAAAAAAAAAAAAswG0AAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-08T10:01:55.439Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "SupportForm.resx",
+              "DocumentMoniker": "D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\QuanLyBanHoa\\SupportForm.resx",
+              "RelativeDocumentMoniker": "QuanLyBanHoa\\SupportForm.resx",
+              "ToolTip": "D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\QuanLyBanHoa\\SupportForm.resx",
+              "RelativeToolTip": "QuanLyBanHoa\\SupportForm.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2024-11-07T16:27:45.172Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Customers.cs",
+              "DocumentMoniker": "D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\QuanLyBanHoa\\Forms\\Customers.cs",
+              "RelativeDocumentMoniker": "QuanLyBanHoa\\Forms\\Customers.cs",
+              "ToolTip": "D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\QuanLyBanHoa\\Forms\\Customers.cs",
+              "RelativeToolTip": "QuanLyBanHoa\\Forms\\Customers.cs",
+              "ViewState": "AQIAADAAAAAAAAAAAAAowD4AAAA6AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-07T14:51:59.585Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "DataProvider.cs",
+              "DocumentMoniker": "D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\QuanLyBanHoa\\DAO\\DataProvider.cs",
+              "RelativeDocumentMoniker": "QuanLyBanHoa\\DAO\\DataProvider.cs",
+              "ToolTip": "D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\QuanLyBanHoa\\DAO\\DataProvider.cs",
+              "RelativeToolTip": "QuanLyBanHoa\\DAO\\DataProvider.cs",
+              "ViewState": "AQIAAHsAAAAAAAAAAAAowAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-29T13:04:15.517Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "CustomerDAO.cs",
+              "DocumentMoniker": "D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\QuanLyBanHoa\\DAO\\CustomerDAO.cs",
+              "RelativeDocumentMoniker": "QuanLyBanHoa\\DAO\\CustomerDAO.cs",
+              "ToolTip": "D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\QuanLyBanHoa\\DAO\\CustomerDAO.cs",
+              "RelativeToolTip": "QuanLyBanHoa\\DAO\\CustomerDAO.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-29T13:04:10.452Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "AccountDAO.cs",
+              "DocumentMoniker": "D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\QuanLyBanHoa\\DAO\\AccountDAO.cs",
+              "RelativeDocumentMoniker": "QuanLyBanHoa\\DAO\\AccountDAO.cs",
+              "ToolTip": "D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\QuanLyBanHoa\\DAO\\AccountDAO.cs",
+              "RelativeToolTip": "QuanLyBanHoa\\DAO\\AccountDAO.cs",
+              "ViewState": "AQIAACkAAAAAAAAAAAAswAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-29T13:03:50.72Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "UserManagement.cs",
+              "DocumentMoniker": "D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\QuanLyBanHoa\\Forms\\UserManagement.cs",
+              "RelativeDocumentMoniker": "QuanLyBanHoa\\Forms\\UserManagement.cs",
+              "ToolTip": "D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\QuanLyBanHoa\\Forms\\UserManagement.cs*",
+              "RelativeToolTip": "QuanLyBanHoa\\Forms\\UserManagement.cs*",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-29T13:06:44.147Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "CreateAccount.cs",
+              "DocumentMoniker": "D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\QuanLyBanHoa\\Forms\\CreateAccount.cs",
+              "RelativeDocumentMoniker": "QuanLyBanHoa\\Forms\\CreateAccount.cs",
+              "ToolTip": "D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\QuanLyBanHoa\\Forms\\CreateAccount.cs",
+              "RelativeToolTip": "QuanLyBanHoa\\Forms\\CreateAccount.cs",
+              "ViewState": "AQIAAGgAAAAAAAAAAAAswHsAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-29T13:05:15.331Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ImportGoodDAO.cs",
+              "DocumentMoniker": "D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\QuanLyBanHoa\\DAO\\ImportGoodDAO.cs",
+              "RelativeDocumentMoniker": "QuanLyBanHoa\\DAO\\ImportGoodDAO.cs",
+              "ToolTip": "D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\QuanLyBanHoa\\DAO\\ImportGoodDAO.cs",
+              "RelativeToolTip": "QuanLyBanHoa\\DAO\\ImportGoodDAO.cs",
+              "ViewState": "AQIAABAAAAAAAAAAAAAQwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-29T13:04:48.491Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "BillDAO.cs",
+              "DocumentMoniker": "D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\QuanLyBanHoa\\DAO\\BillDAO.cs",
+              "RelativeDocumentMoniker": "QuanLyBanHoa\\DAO\\BillDAO.cs",
+              "ToolTip": "D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\QuanLyBanHoa\\DAO\\BillDAO.cs",
+              "RelativeToolTip": "QuanLyBanHoa\\DAO\\BillDAO.cs",
+              "ViewState": "AQIAACIAAAAAAAAAAAAkwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-29T13:04:01.098Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "ChangePassword.cs",
+              "DocumentMoniker": "D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\QuanLyBanHoa\\Forms\\ChangePassword.cs",
+              "RelativeDocumentMoniker": "QuanLyBanHoa\\Forms\\ChangePassword.cs",
+              "ToolTip": "D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\QuanLyBanHoa\\Forms\\ChangePassword.cs",
+              "RelativeToolTip": "QuanLyBanHoa\\Forms\\ChangePassword.cs",
+              "ViewState": "AQIAABUAAAAAAAAAAAAYwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-29T13:02:16.756Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "login.cs",
+              "DocumentMoniker": "D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\QuanLyBanHoa\\login.cs",
+              "RelativeDocumentMoniker": "QuanLyBanHoa\\login.cs",
+              "ToolTip": "D:\\Phan_mem_quan_ly_ban_hoa\\Do-An-Quan-Ly-Ban-Hoa-main\\QuanLyCuaHangBanHoa\\Application\\QuanLyBanHoa\\login.cs",
+              "RelativeToolTip": "QuanLyBanHoa\\login.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-29T12:58:32.514Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

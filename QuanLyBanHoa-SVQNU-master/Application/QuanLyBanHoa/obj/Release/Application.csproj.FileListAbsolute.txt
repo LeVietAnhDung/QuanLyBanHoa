@@ -1,0 +1,89 @@
+F:\Cong Nghe Phan Mem\Project Selling Flower\QuanLyCuaHangBanHoa\UserUI\QuanLyBanHoa\bin\Release\QuanLyBanHoa.exe.config
+F:\Cong Nghe Phan Mem\Project Selling Flower\QuanLyCuaHangBanHoa\UserUI\QuanLyBanHoa\bin\Release\QuanLyBanHoa.exe
+F:\Cong Nghe Phan Mem\Project Selling Flower\QuanLyCuaHangBanHoa\UserUI\QuanLyBanHoa\bin\Release\QuanLyBanHoa.pdb
+F:\Cong Nghe Phan Mem\Project Selling Flower\QuanLyCuaHangBanHoa\UserUI\QuanLyBanHoa\bin\Release\FontAwesome.Sharp.dll
+F:\Cong Nghe Phan Mem\Project Selling Flower\QuanLyCuaHangBanHoa\UserUI\QuanLyBanHoa\bin\Release\System.Buffers.dll
+F:\Cong Nghe Phan Mem\Project Selling Flower\QuanLyCuaHangBanHoa\UserUI\QuanLyBanHoa\bin\Release\System.Memory.dll
+F:\Cong Nghe Phan Mem\Project Selling Flower\QuanLyCuaHangBanHoa\UserUI\QuanLyBanHoa\bin\Release\System.Numerics.Vectors.dll
+F:\Cong Nghe Phan Mem\Project Selling Flower\QuanLyCuaHangBanHoa\UserUI\QuanLyBanHoa\bin\Release\System.Runtime.CompilerServices.Unsafe.dll
+F:\Cong Nghe Phan Mem\Project Selling Flower\QuanLyCuaHangBanHoa\UserUI\QuanLyBanHoa\bin\Release\System.Buffers.xml
+F:\Cong Nghe Phan Mem\Project Selling Flower\QuanLyCuaHangBanHoa\UserUI\QuanLyBanHoa\bin\Release\System.Memory.xml
+F:\Cong Nghe Phan Mem\Project Selling Flower\QuanLyCuaHangBanHoa\UserUI\QuanLyBanHoa\bin\Release\System.Numerics.Vectors.xml
+F:\Cong Nghe Phan Mem\Project Selling Flower\QuanLyCuaHangBanHoa\UserUI\QuanLyBanHoa\bin\Release\System.Runtime.CompilerServices.Unsafe.xml
+F:\Cong Nghe Phan Mem\Project Selling Flower\QuanLyCuaHangBanHoa\UserUI\QuanLyBanHoa\obj\Release\QuanLyBanHoa.Forms.AddProduct.resources
+F:\Cong Nghe Phan Mem\Project Selling Flower\QuanLyCuaHangBanHoa\UserUI\QuanLyBanHoa\obj\Release\QuanLyBanHoa.Forms.Customers.resources
+F:\Cong Nghe Phan Mem\Project Selling Flower\QuanLyCuaHangBanHoa\UserUI\QuanLyBanHoa\obj\Release\QuanLyBanHoa.Forms.Setting.resources
+F:\Cong Nghe Phan Mem\Project Selling Flower\QuanLyCuaHangBanHoa\UserUI\QuanLyBanHoa\obj\Release\QuanLyBanHoa.MainScreen.resources
+F:\Cong Nghe Phan Mem\Project Selling Flower\QuanLyCuaHangBanHoa\UserUI\QuanLyBanHoa\obj\Release\QuanLyBanHoa.login.resources
+F:\Cong Nghe Phan Mem\Project Selling Flower\QuanLyCuaHangBanHoa\UserUI\QuanLyBanHoa\obj\Release\QuanLyBanHoa.Products.resources
+F:\Cong Nghe Phan Mem\Project Selling Flower\QuanLyCuaHangBanHoa\UserUI\QuanLyBanHoa\obj\Release\QuanLyBanHoa.Properties.Resources.resources
+F:\Cong Nghe Phan Mem\Project Selling Flower\QuanLyCuaHangBanHoa\UserUI\QuanLyBanHoa\obj\Release\Application.csproj.GenerateResource.cache
+F:\Cong Nghe Phan Mem\Project Selling Flower\QuanLyCuaHangBanHoa\UserUI\QuanLyBanHoa\obj\Release\Application.csproj.CoreCompileInputs.cache
+F:\Cong Nghe Phan Mem\Project Selling Flower\QuanLyCuaHangBanHoa\UserUI\QuanLyBanHoa\obj\Release\Application.csproj.CopyComplete
+F:\Cong Nghe Phan Mem\Project Selling Flower\QuanLyCuaHangBanHoa\UserUI\QuanLyBanHoa\obj\Release\QuanLyBanHoa.exe
+F:\Cong Nghe Phan Mem\Project Selling Flower\QuanLyCuaHangBanHoa\UserUI\QuanLyBanHoa\obj\Release\QuanLyBanHoa.pdb
+F:\Cong Nghe Phan Mem\Project Selling Flower\QuanLyCuaHangBanHoa\UserUI\QuanLyBanHoa\obj\Release\Application.csprojAssemblyReference.cache
+F:\Cong Nghe Phan Mem\Source code\QuanLyCuaHangBanHoa\Application\QuanLyBanHoa\bin\Release\QuanLyBanHoa.exe.config
+F:\Cong Nghe Phan Mem\Source code\QuanLyCuaHangBanHoa\Application\QuanLyBanHoa\bin\Release\QuanLyBanHoa.exe
+F:\Cong Nghe Phan Mem\Source code\QuanLyCuaHangBanHoa\Application\QuanLyBanHoa\bin\Release\QuanLyBanHoa.pdb
+F:\Cong Nghe Phan Mem\Source code\QuanLyCuaHangBanHoa\Application\QuanLyBanHoa\bin\Release\FontAwesome.Sharp.dll
+F:\Cong Nghe Phan Mem\Source code\QuanLyCuaHangBanHoa\Application\QuanLyBanHoa\bin\Release\System.Buffers.dll
+F:\Cong Nghe Phan Mem\Source code\QuanLyCuaHangBanHoa\Application\QuanLyBanHoa\bin\Release\System.Memory.dll
+F:\Cong Nghe Phan Mem\Source code\QuanLyCuaHangBanHoa\Application\QuanLyBanHoa\bin\Release\System.Numerics.Vectors.dll
+F:\Cong Nghe Phan Mem\Source code\QuanLyCuaHangBanHoa\Application\QuanLyBanHoa\bin\Release\System.Runtime.CompilerServices.Unsafe.dll
+F:\Cong Nghe Phan Mem\Source code\QuanLyCuaHangBanHoa\Application\QuanLyBanHoa\bin\Release\System.Buffers.xml
+F:\Cong Nghe Phan Mem\Source code\QuanLyCuaHangBanHoa\Application\QuanLyBanHoa\bin\Release\System.Memory.xml
+F:\Cong Nghe Phan Mem\Source code\QuanLyCuaHangBanHoa\Application\QuanLyBanHoa\bin\Release\System.Numerics.Vectors.xml
+F:\Cong Nghe Phan Mem\Source code\QuanLyCuaHangBanHoa\Application\QuanLyBanHoa\bin\Release\System.Runtime.CompilerServices.Unsafe.xml
+F:\Cong Nghe Phan Mem\Source code\QuanLyCuaHangBanHoa\Application\QuanLyBanHoa\obj\Release\Application.csprojAssemblyReference.cache
+F:\Cong Nghe Phan Mem\Source code\QuanLyCuaHangBanHoa\Application\QuanLyBanHoa\obj\Release\QuanLyBanHoa.Forms.AddProduct.resources
+F:\Cong Nghe Phan Mem\Source code\QuanLyCuaHangBanHoa\Application\QuanLyBanHoa\obj\Release\QuanLyBanHoa.Forms.ChangePassword.resources
+F:\Cong Nghe Phan Mem\Source code\QuanLyCuaHangBanHoa\Application\QuanLyBanHoa\obj\Release\QuanLyBanHoa.Forms.CreateAccount.resources
+F:\Cong Nghe Phan Mem\Source code\QuanLyCuaHangBanHoa\Application\QuanLyBanHoa\obj\Release\QuanLyBanHoa.Forms.Customers.resources
+F:\Cong Nghe Phan Mem\Source code\QuanLyCuaHangBanHoa\Application\QuanLyBanHoa\obj\Release\QuanLyBanHoa.Forms.ImportGoods.resources
+F:\Cong Nghe Phan Mem\Source code\QuanLyCuaHangBanHoa\Application\QuanLyBanHoa\obj\Release\QuanLyBanHoa.Forms.SellProduct.resources
+F:\Cong Nghe Phan Mem\Source code\QuanLyCuaHangBanHoa\Application\QuanLyBanHoa\obj\Release\QuanLyBanHoa.Forms.Setting.resources
+F:\Cong Nghe Phan Mem\Source code\QuanLyCuaHangBanHoa\Application\QuanLyBanHoa\obj\Release\QuanLyBanHoa.Forms.UserInformation.resources
+F:\Cong Nghe Phan Mem\Source code\QuanLyCuaHangBanHoa\Application\QuanLyBanHoa\obj\Release\QuanLyBanHoa.Forms.UserManagement.resources
+F:\Cong Nghe Phan Mem\Source code\QuanLyCuaHangBanHoa\Application\QuanLyBanHoa\obj\Release\QuanLyBanHoa.MainScreen.resources
+F:\Cong Nghe Phan Mem\Source code\QuanLyCuaHangBanHoa\Application\QuanLyBanHoa\obj\Release\QuanLyBanHoa.login.resources
+F:\Cong Nghe Phan Mem\Source code\QuanLyCuaHangBanHoa\Application\QuanLyBanHoa\obj\Release\QuanLyBanHoa.Products.resources
+F:\Cong Nghe Phan Mem\Source code\QuanLyCuaHangBanHoa\Application\QuanLyBanHoa\obj\Release\QuanLyBanHoa.Properties.Resources.resources
+F:\Cong Nghe Phan Mem\Source code\QuanLyCuaHangBanHoa\Application\QuanLyBanHoa\obj\Release\Application.csproj.GenerateResource.cache
+F:\Cong Nghe Phan Mem\Source code\QuanLyCuaHangBanHoa\Application\QuanLyBanHoa\obj\Release\Application.csproj.CoreCompileInputs.cache
+F:\Cong Nghe Phan Mem\Source code\QuanLyCuaHangBanHoa\Application\QuanLyBanHoa\obj\Release\Application.csproj.CopyComplete
+F:\Cong Nghe Phan Mem\Source code\QuanLyCuaHangBanHoa\Application\QuanLyBanHoa\obj\Release\QuanLyBanHoa.exe
+F:\Cong Nghe Phan Mem\Source code\QuanLyCuaHangBanHoa\Application\QuanLyBanHoa\obj\Release\QuanLyBanHoa.pdb
+D:\Phan_mem_quan_ly_ban_hoa\Do-An-Quan-Ly-Ban-Hoa-main\QuanLyCuaHangBanHoa\Application\QuanLyBanHoa\bin\Release\QuanLyBanHoa.exe.config
+D:\Phan_mem_quan_ly_ban_hoa\Do-An-Quan-Ly-Ban-Hoa-main\QuanLyCuaHangBanHoa\Application\QuanLyBanHoa\bin\Release\QuanLyBanHoa.exe
+D:\Phan_mem_quan_ly_ban_hoa\Do-An-Quan-Ly-Ban-Hoa-main\QuanLyCuaHangBanHoa\Application\QuanLyBanHoa\bin\Release\QuanLyBanHoa.pdb
+D:\Phan_mem_quan_ly_ban_hoa\Do-An-Quan-Ly-Ban-Hoa-main\QuanLyCuaHangBanHoa\Application\QuanLyBanHoa\bin\Release\FontAwesome.Sharp.dll
+D:\Phan_mem_quan_ly_ban_hoa\Do-An-Quan-Ly-Ban-Hoa-main\QuanLyCuaHangBanHoa\Application\QuanLyBanHoa\bin\Release\System.Buffers.dll
+D:\Phan_mem_quan_ly_ban_hoa\Do-An-Quan-Ly-Ban-Hoa-main\QuanLyCuaHangBanHoa\Application\QuanLyBanHoa\bin\Release\System.Memory.dll
+D:\Phan_mem_quan_ly_ban_hoa\Do-An-Quan-Ly-Ban-Hoa-main\QuanLyCuaHangBanHoa\Application\QuanLyBanHoa\bin\Release\System.Numerics.Vectors.dll
+D:\Phan_mem_quan_ly_ban_hoa\Do-An-Quan-Ly-Ban-Hoa-main\QuanLyCuaHangBanHoa\Application\QuanLyBanHoa\bin\Release\System.Runtime.CompilerServices.Unsafe.dll
+D:\Phan_mem_quan_ly_ban_hoa\Do-An-Quan-Ly-Ban-Hoa-main\QuanLyCuaHangBanHoa\Application\QuanLyBanHoa\bin\Release\System.Buffers.xml
+D:\Phan_mem_quan_ly_ban_hoa\Do-An-Quan-Ly-Ban-Hoa-main\QuanLyCuaHangBanHoa\Application\QuanLyBanHoa\bin\Release\System.Memory.xml
+D:\Phan_mem_quan_ly_ban_hoa\Do-An-Quan-Ly-Ban-Hoa-main\QuanLyCuaHangBanHoa\Application\QuanLyBanHoa\bin\Release\System.Numerics.Vectors.xml
+D:\Phan_mem_quan_ly_ban_hoa\Do-An-Quan-Ly-Ban-Hoa-main\QuanLyCuaHangBanHoa\Application\QuanLyBanHoa\bin\Release\System.Runtime.CompilerServices.Unsafe.xml
+D:\Phan_mem_quan_ly_ban_hoa\Do-An-Quan-Ly-Ban-Hoa-main\QuanLyCuaHangBanHoa\Application\QuanLyBanHoa\obj\Release\Application.csproj.AssemblyReference.cache
+D:\Phan_mem_quan_ly_ban_hoa\Do-An-Quan-Ly-Ban-Hoa-main\QuanLyCuaHangBanHoa\Application\QuanLyBanHoa\obj\Release\QuanLyBanHoa.Forms.AddProduct.resources
+D:\Phan_mem_quan_ly_ban_hoa\Do-An-Quan-Ly-Ban-Hoa-main\QuanLyCuaHangBanHoa\Application\QuanLyBanHoa\obj\Release\QuanLyBanHoa.Forms.ChangePassword.resources
+D:\Phan_mem_quan_ly_ban_hoa\Do-An-Quan-Ly-Ban-Hoa-main\QuanLyCuaHangBanHoa\Application\QuanLyBanHoa\obj\Release\QuanLyBanHoa.Forms.CreateAccount.resources
+D:\Phan_mem_quan_ly_ban_hoa\Do-An-Quan-Ly-Ban-Hoa-main\QuanLyCuaHangBanHoa\Application\QuanLyBanHoa\obj\Release\QuanLyBanHoa.Forms.Customers.resources
+D:\Phan_mem_quan_ly_ban_hoa\Do-An-Quan-Ly-Ban-Hoa-main\QuanLyCuaHangBanHoa\Application\QuanLyBanHoa\obj\Release\QuanLyBanHoa.Forms.ImportGoods.resources
+D:\Phan_mem_quan_ly_ban_hoa\Do-An-Quan-Ly-Ban-Hoa-main\QuanLyCuaHangBanHoa\Application\QuanLyBanHoa\obj\Release\QuanLyBanHoa.Forms.SellProduct.resources
+D:\Phan_mem_quan_ly_ban_hoa\Do-An-Quan-Ly-Ban-Hoa-main\QuanLyCuaHangBanHoa\Application\QuanLyBanHoa\obj\Release\QuanLyBanHoa.Forms.Setting.resources
+D:\Phan_mem_quan_ly_ban_hoa\Do-An-Quan-Ly-Ban-Hoa-main\QuanLyCuaHangBanHoa\Application\QuanLyBanHoa\obj\Release\QuanLyBanHoa.Forms.UserInformation.resources
+D:\Phan_mem_quan_ly_ban_hoa\Do-An-Quan-Ly-Ban-Hoa-main\QuanLyCuaHangBanHoa\Application\QuanLyBanHoa\obj\Release\QuanLyBanHoa.Forms.UserManagement.resources
+D:\Phan_mem_quan_ly_ban_hoa\Do-An-Quan-Ly-Ban-Hoa-main\QuanLyCuaHangBanHoa\Application\QuanLyBanHoa\obj\Release\QuanLyBanHoa.MainScreen.resources
+D:\Phan_mem_quan_ly_ban_hoa\Do-An-Quan-Ly-Ban-Hoa-main\QuanLyCuaHangBanHoa\Application\QuanLyBanHoa\obj\Release\QuanLyBanHoa.login.resources
+D:\Phan_mem_quan_ly_ban_hoa\Do-An-Quan-Ly-Ban-Hoa-main\QuanLyCuaHangBanHoa\Application\QuanLyBanHoa\obj\Release\QuanLyBanHoa.Products.resources
+D:\Phan_mem_quan_ly_ban_hoa\Do-An-Quan-Ly-Ban-Hoa-main\QuanLyCuaHangBanHoa\Application\QuanLyBanHoa\obj\Release\QuanLyBanHoa.Properties.Resources.resources
+D:\Phan_mem_quan_ly_ban_hoa\Do-An-Quan-Ly-Ban-Hoa-main\QuanLyCuaHangBanHoa\Application\QuanLyBanHoa\obj\Release\Application.csproj.GenerateResource.cache
+D:\Phan_mem_quan_ly_ban_hoa\Do-An-Quan-Ly-Ban-Hoa-main\QuanLyCuaHangBanHoa\Application\QuanLyBanHoa\obj\Release\Application.csproj.CoreCompileInputs.cache
+D:\Phan_mem_quan_ly_ban_hoa\Do-An-Quan-Ly-Ban-Hoa-main\QuanLyCuaHangBanHoa\Application\QuanLyBanHoa\obj\Release\Applicat.44B5EDA2.Up2Date
+D:\Phan_mem_quan_ly_ban_hoa\Do-An-Quan-Ly-Ban-Hoa-main\QuanLyCuaHangBanHoa\Application\QuanLyBanHoa\obj\Release\QuanLyBanHoa.exe
+D:\Phan_mem_quan_ly_ban_hoa\Do-An-Quan-Ly-Ban-Hoa-main\QuanLyCuaHangBanHoa\Application\QuanLyBanHoa\obj\Release\QuanLyBanHoa.pdb
+D:\Phan_mem_quan_ly_ban_hoa\Do-An-Quan-Ly-Ban-Hoa-main\QuanLyCuaHangBanHoa\Application\QuanLyBanHoa\obj\Release\QuanLyBanHoa.SupportForm.resources
+D:\Phan_mem_quan_ly_ban_hoa\Do-An-Quan-Ly-Ban-Hoa-main\QuanLyCuaHangBanHoa\Application\QuanLyBanHoa\obj\Release\QuanLyBanHoa.ChatForm.resources
